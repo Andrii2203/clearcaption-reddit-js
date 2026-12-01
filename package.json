@@ -1,0 +1,16 @@
+{
+  "name": "clearcaption-reddit",
+  "version": "0.1.0",
+  "description": "Search all of Reddit by keyword from Node, Deno, Bun or edge — no Reddit account, OAuth app or cookies. Posts billed once across queries. Zero dependencies.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts", "cli.js", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["reddit", "reddit-api", "reddit-scraper", "reddit-search", "subreddit", "social-media", "monitoring", "apify", "mcp"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/Andrii2203/clearcaption-reddit-js.git" },
+  "homepage": "https://apify.com/clearcaption/reddit-search",
+  "bin": { "clearcaption-reddit": "cli.js" },
+  "scripts": { "test": "node tests/offline.test.js" }
+}
